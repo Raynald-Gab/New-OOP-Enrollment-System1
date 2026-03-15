@@ -9,14 +9,14 @@
 
             StudentRegistration registrar = new StudentRegistration();
 
-            registrar.addStudent(new Student("Cardo Dalisay", 101));
-            registrar.addStudent(new Student("Liza Soberano", 102));
-            registrar.addStudent(new Student("Nadine Lustre", 103));
+            registrar.addStudent(new Student("Cardo Dalisay", 101, "BSIT"));
+            registrar.addStudent(new Student("Liza Soberano", 102, "BSCS"));
+            registrar.addStudent(new Student("Nadine Lustre", 103, "BSIS"));
 
             System.out.println("Original List");
             registrar.DisplayStudent();
 
-            registrar.updateStudent(new Student("Nadine Reid", 103));
+            registrar.updateStudent(new Student("Nadine Reid", 103, "BSIS"));
 
             System.out.println("After Update");
             registrar.DisplayStudent();
@@ -26,5 +26,4 @@
             Course courseWeb = new Course("IS303", "Web Development", "BSIS");
 
             System.out.println("\nCreated Courses: " + courseJava.getCourseName() + ", " + courseDb.getCourseName() + ", " + courseWeb.getCourseName());
-        }
-    }
+        }}

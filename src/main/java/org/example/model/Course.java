@@ -33,4 +33,17 @@ public class Course {
     public void setCProgram(String program){
         this.Program = program;
     }
+
+    public void cDisplay(){
+        System.out.printf("\nCourse Name: %s\nCourse ID: %s\nProgram: %s",getCourseName(), getCourseID(), getProgram());
+    }
+
+    @Override
+    public String toString() {
+        return "Course{" +
+                "courseID='" + courseID + '\'' +
+                ", courseName='" + courseName + '\'' +
+                ", Program='" + Program + '\'' +
+                '}';
+    }
 }
